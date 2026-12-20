@@ -1,5 +1,11 @@
 # sveltekit-auth
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build sveltekit-auth on Orunbase →](https://orunbase.com/baselines/sveltekit-auth/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Auth.js's [SvelteKit example](https://github.com/nextauthjs/sveltekit-auth-example)
 — a home page, a sign-in page, a page only a signed-in visitor can read and a
 sign-out, over [`@auth/sveltekit`](https://authjs.dev/reference/sveltekit)
